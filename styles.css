@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+
+:root {
+    --cor-principal: #FF862A;
+    --fundo-escuro: #2c2c2c;
+    --fundo-claro: #F4F4F4;
+    --texto-claro: #FFFFFF;
+    --texto-escuro: #333333;
+    --cor-secundaria: #FFD700;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    color: var(--texto-escuro);
+    background-color: var(--fundo-claro);
+}
+
+header {
+    background-color: var(--fundo-escuro);
+    color: var(--texto-claro);
+    padding: 2rem 0;
+}
+
+.nav-link {
+    color: var(--texto-claro);
+    font-weight: 600;
+    transition: color 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+    color: var(--cor-secundaria);
+}
+
+.inicio-fundo {
+    background-image: url('img/4965007.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+}
+
+.img-inicio {
+    width: 45rem;
+    height: auto;
+    object-fit: cover;
+}
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.botao-inicio {
+    background-color: var(--cor-principal);
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    align-content: center;
+    text-align: center;
+}
+
+.display-4 {
+    text-shadow: -5px 5px var(--cor-principal);
+}
+
+#tropicalia {
+    background-color: var(--fundo-claro);
+    padding-top: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    background: url('img/flor.png') top right no-repeat,
+        url('img/flor2.png') left bottom no-repeat;
+    background-size: 10%;
+}
+
+h2 {
+    font-size: 3rem;
+    color: var(--fundo-escuro);
+}
+
+#contato {
+    background-color: var(--fundo-escuro);
+    color: var(--texto-claro);
+    padding: 5rem 0;
+    border-radius: 30px;
+}
+
+.formulario {
+    background-color: var(--fundo-claro);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-control {
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+footer {
+    background-color: var(--fundo-escuro);
+    color: var(--texto-claro);
+    padding: 2rem 0;
+}
+
+footer i {
+    font-size: 2rem;
+    margin: 0 10px;
+    color: var(--texto-claro);
+}
+
+footer i:hover {
+    color: var(--cor-secundaria);
+}
+
+/* Ajustes para uma boa experiência em dispositivos móveis */
+@media (max-width: 768px) {
+    .img-inicio {
+        display: none;
+    }
+    .inicio-fundo {
+        flex-direction: column;
+        align-items: center;
+    }
+}
